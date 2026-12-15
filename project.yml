@@ -1,0 +1,41 @@
+name: IronLog
+options:
+  deploymentTarget:
+    iOS: '26.0'
+settings:
+  base:
+    SWIFT_VERSION: '5.0'
+    TARGETED_DEVICE_FAMILY: '1'
+    GENERATE_INFOPLIST_FILE: YES
+    MARKETING_VERSION: '1.0.0'
+    CURRENT_PROJECT_VERSION: '1'
+targets:
+  IronLog:
+    type: application
+    platform: iOS
+    sources:
+      - IronLog
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.ironlog.native
+        INFOPLIST_KEY_CFBundleDisplayName: IronLog
+        INFOPLIST_KEY_NSSupportsLiveActivities: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+    dependencies:
+      - target: IronLogWidget
+  IronLogWidget:
+    type: app-extension
+    platform: iOS
+    sources:
+      - IronLogWidget
+      - path: IronLog/Core/RestAttributes.swift
+    info:
+      path: IronLogWidget/Info.plist
+      properties:
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.ironlog.native.widget
+        SKIP_INSTALL: YES

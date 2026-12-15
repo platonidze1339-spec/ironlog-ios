@@ -1,0 +1,1432 @@
+[
+  {
+    "id": "user_upper_4",
+    "category": "general",
+    "name": "Верх 4 дня (Твоя база)",
+    "badge": "4 дня • Верх",
+    "description": "Твой исходный 4-дневный сплит с акцентом на грудь, плечи, спину и руки.",
+    "days": [
+      {
+        "day": 1,
+        "title": "День 1",
+        "muscles": "Грудь, плечи, трицепс",
+        "exercises": [
+          {
+            "name": "Жим на плечи",
+            "defaultSets": 4,
+            "muscle": "Плечи"
+          },
+          {
+            "name": "Бабочка",
+            "defaultSets": 3,
+            "muscle": "Грудь"
+          },
+          {
+            "name": "Махи",
+            "defaultSets": 4,
+            "muscle": "Плечи"
+          },
+          {
+            "name": "Хаммер",
+            "defaultSets": 2,
+            "muscle": "Грудь"
+          },
+          {
+            "name": "Сгибание трицепса",
+            "defaultSets": 4,
+            "muscle": "Трицепс"
+          },
+          {
+            "name": "Сгибание из-за головы",
+            "defaultSets": 3,
+            "muscle": "Трицепс"
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "День 2",
+        "muscles": "Спина, бицепс, задняя дельта",
+        "exercises": [
+          {
+            "name": "Тяга узким хватом",
+            "defaultSets": 4,
+            "muscle": "Спина"
+          },
+          {
+            "name": "Т-гриф",
+            "defaultSets": 4,
+            "muscle": "Спина"
+          },
+          {
+            "name": "Тяга к спине",
+            "defaultSets": 3,
+            "muscle": "Спина"
+          },
+          {
+            "name": "Бицепс с Z-грифом",
+            "defaultSets": 3,
+            "muscle": "Бицепс"
+          },
+          {
+            "name": "Бицепс на скамье",
+            "defaultSets": 4,
+            "muscle": "Бицепс"
+          },
+          {
+            "name": "Задняя дельта",
+            "defaultSets": 4,
+            "muscle": "Плечи"
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "День 3",
+        "muscles": "Грудь, плечи, трицепс",
+        "exercises": [
+          {
+            "name": "Жим гантелей",
+            "defaultSets": 4,
+            "muscle": "Грудь"
+          },
+          {
+            "name": "Бабочка",
+            "defaultSets": 4,
+            "muscle": "Грудь"
+          },
+          {
+            "name": "Хаммер",
+            "defaultSets": 2,
+            "muscle": "Грудь"
+          },
+          {
+            "name": "Жим на плечи",
+            "defaultSets": 2,
+            "muscle": "Плечи"
+          },
+          {
+            "name": "Трицепс из-за головы",
+            "defaultSets": 4,
+            "muscle": "Трицепс"
+          },
+          {
+            "name": "Махи",
+            "defaultSets": 2,
+            "muscle": "Плечи"
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "title": "День 4",
+        "muscles": "Спина, бицепс, дельта",
+        "exercises": [
+          {
+            "name": "Подтягивания",
+            "defaultSets": 2,
+            "muscle": "Спина"
+          },
+          {
+            "name": "Вертикальная тяга к спине",
+            "defaultSets": 3,
+            "muscle": "Спина"
+          },
+          {
+            "name": "Пуловер",
+            "defaultSets": 2,
+            "muscle": "Спина"
+          },
+          {
+            "name": "Бицепс с грифом",
+            "defaultSets": 4,
+            "muscle": "Бицепс"
+          },
+          {
+            "name": "Бицепс на скамье",
+            "defaultSets": 3,
+            "muscle": "Бицепс"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fullbody_3",
+    "category": "general",
+    "name": "Full Body (Всё тело)",
+    "badge": "3 дня • База",
+    "description": "Проработка всего тела 3 раза в неделю. Оптимально при плотном графике и для частой стимуляции мышц.",
+    "days": [
+      {
+        "day": 1,
+        "title": "День A",
+        "muscles": "Всё тело — база",
+        "exercises": [
+          {
+            "name": "Приседания со штангой",
+            "defaultSets": 3,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Жим штанги лёжа",
+            "defaultSets": 3,
+            "muscle": "Грудь"
+          },
+          {
+            "name": "Тяга штанги в наклоне",
+            "defaultSets": 3,
+            "muscle": "Спина"
+          },
+          {
+            "name": "Махи гантелями в стороны",
+            "defaultSets": 3,
+            "muscle": "Плечи"
+          },
+          {
+            "name": "Бицепс с Z-грифом",
+            "defaultSets": 2,
+            "muscle": "Бицепс"
+          },
+          {
+            "name": "Подъём на носки стоя",
+            "defaultSets": 3,
+            "muscle": "Икры"
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "День B",
+        "muscles": "Всё тело — тяги и жимы",
+        "exercises": [
+          {
+            "name": "Румынская тяга",
+            "defaultSets": 3,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Жим гантелей на наклонной",
+            "defaultSets": 3,
+            "muscle": "Грудь"
+          },
+          {
+            "name": "Подтягивания",
+            "defaultSets": 3,
+            "muscle": "Спина"
+          },
+          {
+            "name": "Армейский жим",
+            "defaultSets": 3,
+            "muscle": "Плечи"
+          },
+          {
+            "name": "Разгибание трицепса на блоке",
+            "defaultSets": 3,
+            "muscle": "Трицепс"
+          },
+          {
+            "name": "Сгибания запястий",
+            "defaultSets": 2,
+            "muscle": "Предплечья"
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "День C",
+        "muscles": "Всё тело — объём",
+        "exercises": [
+          {
+            "name": "Жим ногами",
+            "defaultSets": 3,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Отжимания на брусьях",
+            "defaultSets": 3,
+            "muscle": "Грудь"
+          },
+          {
+            "name": "Горизонтальная тяга блока",
+            "defaultSets": 3,
+            "muscle": "Спина"
+          },
+          {
+            "name": "Задняя дельта в тренажёре",
+            "defaultSets": 3,
+            "muscle": "Плечи"
+          },
+          {
+            "name": "Молотки с гантелями",
+            "defaultSets": 3,
+            "muscle": "Бицепс"
+          },
+          {
+            "name": "Подъём на носки сидя",
+            "defaultSets": 3,
+            "muscle": "Икры"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "upper_lower_4",
+    "category": "general",
+    "name": "Upper / Lower (Верх / Низ)",
+    "badge": "4 дня • Баланс",
+    "description": "Чередование тренировок верха и низа с тяжёлыми и объёмными днями. Золотой стандарт для роста силы и массы.",
+    "days": [
+      {
+        "day": 1,
+        "title": "Верх A",
+        "muscles": "Тяжёлый верх",
+        "exercises": [
+          {
+            "name": "Жим штанги лёжа",
+            "defaultSets": 4,
+            "muscle": "Грудь"
+          },
+          {
+            "name": "Тяга штанги в наклоне",
+            "defaultSets": 4,
+            "muscle": "Спина"
+          },
+          {
+            "name": "Жим гантелей сидя",
+            "defaultSets": 3,
+            "muscle": "Плечи"
+          },
+          {
+            "name": "Вертикальная тяга",
+            "defaultSets": 3,
+            "muscle": "Спина"
+          },
+          {
+            "name": "Бицепс с Z-грифом",
+            "defaultSets": 3,
+            "muscle": "Бицепс"
+          },
+          {
+            "name": "Французский жим",
+            "defaultSets": 3,
+            "muscle": "Трицепс"
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Низ A",
+        "muscles": "Акцент на квадрицепсы",
+        "exercises": [
+          {
+            "name": "Приседания со штангой",
+            "defaultSets": 4,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Румынская тяга",
+            "defaultSets": 3,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Разгибания ног в тренажёре",
+            "defaultSets": 3,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Сгибания ног лёжа",
+            "defaultSets": 3,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Подъём на носки стоя",
+            "defaultSets": 4,
+            "muscle": "Икры"
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Верх B",
+        "muscles": "Объёмный верх",
+        "exercises": [
+          {
+            "name": "Жим гантелей на наклонной",
+            "defaultSets": 4,
+            "muscle": "Грудь"
+          },
+          {
+            "name": "Подтягивания",
+            "defaultSets": 3,
+            "muscle": "Спина"
+          },
+          {
+            "name": "Бабочка",
+            "defaultSets": 3,
+            "muscle": "Грудь"
+          },
+          {
+            "name": "Горизонтальная тяга",
+            "defaultSets": 3,
+            "muscle": "Спина"
+          },
+          {
+            "name": "Махи гантелями в стороны",
+            "defaultSets": 4,
+            "muscle": "Плечи"
+          },
+          {
+            "name": "Трицепс из-за головы",
+            "defaultSets": 3,
+            "muscle": "Трицепс"
+          },
+          {
+            "name": "Бицепс на скамье",
+            "defaultSets": 3,
+            "muscle": "Бицепс"
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Низ B",
+        "muscles": "Задняя поверхность и икры",
+        "exercises": [
+          {
+            "name": "Жим ногами",
+            "defaultSets": 4,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Сгибания ног сидя",
+            "defaultSets": 4,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Болгарские выпады",
+            "defaultSets": 3,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Подъём на носки сидя",
+            "defaultSets": 4,
+            "muscle": "Икры"
+          },
+          {
+            "name": "Прогулка фермера",
+            "defaultSets": 3,
+            "muscle": "Предплечья"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ppl_3",
+    "category": "general",
+    "name": "Push / Pull / Legs (PPL)",
+    "badge": "3 дня • Сплит",
+    "description": "Логичное разделение на толкающие, тянущие и ноги. Можно выполнять 3 раза в неделю или по кругу 5–6 раз.",
+    "days": [
+      {
+        "day": 1,
+        "title": "Push",
+        "muscles": "Грудь, плечи, трицепс",
+        "exercises": [
+          {
+            "name": "Жим штанги лёжа",
+            "defaultSets": 4,
+            "muscle": "Грудь"
+          },
+          {
+            "name": "Жим гантелей на наклонной",
+            "defaultSets": 3,
+            "muscle": "Грудь"
+          },
+          {
+            "name": "Бабочка",
+            "defaultSets": 3,
+            "muscle": "Грудь"
+          },
+          {
+            "name": "Жим на плечи",
+            "defaultSets": 3,
+            "muscle": "Плечи"
+          },
+          {
+            "name": "Махи в стороны",
+            "defaultSets": 4,
+            "muscle": "Плечи"
+          },
+          {
+            "name": "Разгибание трицепса на блоке",
+            "defaultSets": 3,
+            "muscle": "Трицепс"
+          },
+          {
+            "name": "Трицепс из-за головы",
+            "defaultSets": 3,
+            "muscle": "Трицепс"
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Pull",
+        "muscles": "Спина, задняя дельта, бицепс",
+        "exercises": [
+          {
+            "name": "Подтягивания",
+            "defaultSets": 3,
+            "muscle": "Спина"
+          },
+          {
+            "name": "Тяга штанги в наклоне",
+            "defaultSets": 4,
+            "muscle": "Спина"
+          },
+          {
+            "name": "Тяга горизонтального блока",
+            "defaultSets": 3,
+            "muscle": "Спина"
+          },
+          {
+            "name": "Пуловер в кроссовере",
+            "defaultSets": 3,
+            "muscle": "Спина"
+          },
+          {
+            "name": "Задняя дельта",
+            "defaultSets": 4,
+            "muscle": "Плечи"
+          },
+          {
+            "name": "Бицепс со штангой",
+            "defaultSets": 3,
+            "muscle": "Бицепс"
+          },
+          {
+            "name": "Молотки с гантелями",
+            "defaultSets": 3,
+            "muscle": "Предплечья"
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Legs",
+        "muscles": "Ноги и икры",
+        "exercises": [
+          {
+            "name": "Приседания со штангой",
+            "defaultSets": 4,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Румынская тяга",
+            "defaultSets": 4,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Жим ногами",
+            "defaultSets": 3,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Сгибания ног лёжа",
+            "defaultSets": 3,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Разгибания ног",
+            "defaultSets": 3,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Подъём на носки стоя",
+            "defaultSets": 4,
+            "muscle": "Икры"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "arnold_3",
+    "category": "general",
+    "name": "Сплит Арнольда",
+    "badge": "3 дня • Руки и торс",
+    "description": "Антагонистический сплит: грудь со спиной, отдельный день на плечи и руки, и день ног. Отличный памп рук и плеч.",
+    "days": [
+      {
+        "day": 1,
+        "title": "Грудь + Спина",
+        "muscles": "Антагонисты верха",
+        "exercises": [
+          {
+            "name": "Жим гантелей лёжа",
+            "defaultSets": 4,
+            "muscle": "Грудь"
+          },
+          {
+            "name": "Жим на наклонной скамье",
+            "defaultSets": 4,
+            "muscle": "Грудь"
+          },
+          {
+            "name": "Бабочка",
+            "defaultSets": 3,
+            "muscle": "Грудь"
+          },
+          {
+            "name": "Подтягивания",
+            "defaultSets": 4,
+            "muscle": "Спина"
+          },
+          {
+            "name": "Т-гриф",
+            "defaultSets": 4,
+            "muscle": "Спина"
+          },
+          {
+            "name": "Тяга узким хватом",
+            "defaultSets": 3,
+            "muscle": "Спина"
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Плечи + Руки",
+        "muscles": "Дельты, бицепс, трицепс, предплечья",
+        "exercises": [
+          {
+            "name": "Армейский жим",
+            "defaultSets": 4,
+            "muscle": "Плечи"
+          },
+          {
+            "name": "Махи гантелями в стороны",
+            "defaultSets": 4,
+            "muscle": "Плечи"
+          },
+          {
+            "name": "Задняя дельта",
+            "defaultSets": 3,
+            "muscle": "Плечи"
+          },
+          {
+            "name": "Бицепс с Z-грифом",
+            "defaultSets": 4,
+            "muscle": "Бицепс"
+          },
+          {
+            "name": "Бицепс на скамье",
+            "defaultSets": 3,
+            "muscle": "Бицепс"
+          },
+          {
+            "name": "Французский жим",
+            "defaultSets": 4,
+            "muscle": "Трицепс"
+          },
+          {
+            "name": "Разгибание трицепса на блоке",
+            "defaultSets": 3,
+            "muscle": "Трицепс"
+          },
+          {
+            "name": "Сгибания запястий",
+            "defaultSets": 3,
+            "muscle": "Предплечья"
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Ноги",
+        "muscles": "Квадрицепсы, бицепс бедра, икры",
+        "exercises": [
+          {
+            "name": "Приседания со штангой",
+            "defaultSets": 4,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Выпады с гантелями",
+            "defaultSets": 3,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Сгибания ног лёжа",
+            "defaultSets": 4,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Разгибания ног",
+            "defaultSets": 3,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Подъём на носки стоя",
+            "defaultSets": 4,
+            "muscle": "Икры"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bro_split_5",
+    "category": "general",
+    "name": "Бро-сплит (5 дней)",
+    "badge": "5 дней • Изоляция",
+    "description": "Классический бодибилдерский сплит: по одной основной группе мышц в день с детальной проработкой.",
+    "days": [
+      {
+        "day": 1,
+        "title": "Грудь",
+        "muscles": "Все пучки грудных",
+        "exercises": [
+          {
+            "name": "Жим штанги лёжа",
+            "defaultSets": 4,
+            "muscle": "Грудь"
+          },
+          {
+            "name": "Жим гантелей на наклонной",
+            "defaultSets": 4,
+            "muscle": "Грудь"
+          },
+          {
+            "name": "Хаммер",
+            "defaultSets": 3,
+            "muscle": "Грудь"
+          },
+          {
+            "name": "Бабочка",
+            "defaultSets": 3,
+            "muscle": "Грудь"
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Спина",
+        "muscles": "Ширина и толщина спины",
+        "exercises": [
+          {
+            "name": "Подтягивания",
+            "defaultSets": 4,
+            "muscle": "Спина"
+          },
+          {
+            "name": "Т-гриф",
+            "defaultSets": 4,
+            "muscle": "Спина"
+          },
+          {
+            "name": "Вертикальная тяга к спине",
+            "defaultSets": 3,
+            "muscle": "Спина"
+          },
+          {
+            "name": "Горизонтальная тяга",
+            "defaultSets": 3,
+            "muscle": "Спина"
+          },
+          {
+            "name": "Пуловер",
+            "defaultSets": 3,
+            "muscle": "Спина"
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Ноги",
+        "muscles": "Бёдра и голени",
+        "exercises": [
+          {
+            "name": "Приседания со штангой",
+            "defaultSets": 4,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Жим ногами",
+            "defaultSets": 4,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Румынская тяга",
+            "defaultSets": 3,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Разгибания ног",
+            "defaultSets": 3,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Подъём на носки стоя",
+            "defaultSets": 4,
+            "muscle": "Икры"
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Плечи",
+        "muscles": "Передняя, средняя и задняя дельты",
+        "exercises": [
+          {
+            "name": "Жим на плечи",
+            "defaultSets": 4,
+            "muscle": "Плечи"
+          },
+          {
+            "name": "Махи гантелями в стороны",
+            "defaultSets": 4,
+            "muscle": "Плечи"
+          },
+          {
+            "name": "Задняя дельта в тренажёре",
+            "defaultSets": 4,
+            "muscle": "Плечи"
+          },
+          {
+            "name": "Тяга штанги к подбородку",
+            "defaultSets": 3,
+            "muscle": "Плечи"
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "title": "Руки",
+        "muscles": "Бицепс, трицепс, предплечья",
+        "exercises": [
+          {
+            "name": "Бицепс с Z-грифом",
+            "defaultSets": 4,
+            "muscle": "Бицепс"
+          },
+          {
+            "name": "Бицепс на скамье",
+            "defaultSets": 3,
+            "muscle": "Бицепс"
+          },
+          {
+            "name": "Молотки с гантелями",
+            "defaultSets": 3,
+            "muscle": "Предплечья"
+          },
+          {
+            "name": "Трицепс из-за головы",
+            "defaultSets": 4,
+            "muscle": "Трицепс"
+          },
+          {
+            "name": "Разгибание трицепса на блоке",
+            "defaultSets": 4,
+            "muscle": "Трицепс"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "women_glutes_upper_3",
+    "category": "women",
+    "name": "Низ / Верх: акцент на ягодицы",
+    "badge": "3 дня • Ягодицы и осанка",
+    "description": "Две полноценные тренировки на ягодицы и ноги + один день верха для красивой спины, плеч и тонуса рук.",
+    "days": [
+      {
+        "day": 1,
+        "title": "Низ A (Ягодицы)",
+        "muscles": "Ягодицы, задняя поверхность бедра, икры",
+        "exercises": [
+          {
+            "name": "Ягодичный мост со штангой",
+            "defaultSets": 4,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Румынская тяга с гантелями",
+            "defaultSets": 4,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Болгарские выпады",
+            "defaultSets": 3,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Отведение ноги в кроссовере",
+            "defaultSets": 3,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Сгибания ног лёжа",
+            "defaultSets": 3,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Подъём на носки стоя",
+            "defaultSets": 3,
+            "muscle": "Икры"
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Верх и осанка",
+        "muscles": "Спина, плечи, грудь, руки",
+        "exercises": [
+          {
+            "name": "Вертикальная тяга к груди",
+            "defaultSets": 4,
+            "muscle": "Спина"
+          },
+          {
+            "name": "Горизонтальная тяга блока",
+            "defaultSets": 3,
+            "muscle": "Спина"
+          },
+          {
+            "name": "Жим гантелей на наклонной",
+            "defaultSets": 3,
+            "muscle": "Грудь"
+          },
+          {
+            "name": "Махи гантелями в стороны",
+            "defaultSets": 4,
+            "muscle": "Плечи"
+          },
+          {
+            "name": "Задняя дельта в тренажёре",
+            "defaultSets": 3,
+            "muscle": "Плечи"
+          },
+          {
+            "name": "Разгибание трицепса на блоке",
+            "defaultSets": 3,
+            "muscle": "Трицепс"
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Низ B (Ноги + Ягодицы)",
+        "muscles": "Ягодицы, квадрицепсы, руки",
+        "exercises": [
+          {
+            "name": "Приседания в Смите",
+            "defaultSets": 4,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Жим ногами (высокая постановка)",
+            "defaultSets": 4,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Ягодичный мост в тренажёре",
+            "defaultSets": 3,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Разведение ног в тренажёре",
+            "defaultSets": 4,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Разгибания ног сидя",
+            "defaultSets": 3,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Сгибания на бицепс с гантелями",
+            "defaultSets": 3,
+            "muscle": "Бицепс"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "women_fullbody_3",
+    "category": "women",
+    "name": "Женский Full Body: тонус и форма",
+    "badge": "3 дня • Всё тело",
+    "description": "Сбалансированная проработка всего тела 3 раза в неделю с акцентом на ягодицы, бёдра и подтянутый верх.",
+    "days": [
+      {
+        "day": 1,
+        "title": "День A",
+        "muscles": "Ягодицы, спина, грудь, плечи",
+        "exercises": [
+          {
+            "name": "Ягодичный мост со штангой",
+            "defaultSets": 4,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Приседания гоблет с гантелью",
+            "defaultSets": 3,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Вертикальная тяга к груди",
+            "defaultSets": 3,
+            "muscle": "Спина"
+          },
+          {
+            "name": "Жим гантелей лёжа",
+            "defaultSets": 3,
+            "muscle": "Грудь"
+          },
+          {
+            "name": "Махи гантелями в стороны",
+            "defaultSets": 3,
+            "muscle": "Плечи"
+          },
+          {
+            "name": "Подъём на носки стоя",
+            "defaultSets": 3,
+            "muscle": "Икры"
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "День B",
+        "muscles": "Бёдра, спина, плечи, руки",
+        "exercises": [
+          {
+            "name": "Румынская тяга",
+            "defaultSets": 4,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Выпады назад с гантелями",
+            "defaultSets": 3,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Горизонтальная тяга к поясу",
+            "defaultSets": 3,
+            "muscle": "Спина"
+          },
+          {
+            "name": "Жим гантелей сидя",
+            "defaultSets": 3,
+            "muscle": "Плечи"
+          },
+          {
+            "name": "Разгибание трицепса на блоке",
+            "defaultSets": 3,
+            "muscle": "Трицепс"
+          },
+          {
+            "name": "Сгибания на бицепс с гантелями",
+            "defaultSets": 2,
+            "muscle": "Бицепс"
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "День C",
+        "muscles": "Ягодицы, ноги, верх в тонусе",
+        "exercises": [
+          {
+            "name": "Болгарские выпады",
+            "defaultSets": 3,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Жим ногами",
+            "defaultSets": 3,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Разведение ног в тренажёре",
+            "defaultSets": 4,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Бабочка в тренажёре",
+            "defaultSets": 3,
+            "muscle": "Грудь"
+          },
+          {
+            "name": "Задняя дельта в тренажёре",
+            "defaultSets": 3,
+            "muscle": "Плечи"
+          },
+          {
+            "name": "Пуловер в кроссовере",
+            "defaultSets": 3,
+            "muscle": "Спина"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "women_upper_lower_4",
+    "category": "women",
+    "name": "Низ / Верх: 4 дня (баланс)",
+    "badge": "4 дня • Ягодицы и силуэт",
+    "description": "Два дня на ягодицы и ноги + два дня на спину, плечи и руки. Подходит для гармоничной фигуры и проработки осанки.",
+    "days": [
+      {
+        "day": 1,
+        "title": "Низ A (Ягодицы + задняя)",
+        "muscles": "Ягодицы, бицепс бедра, икры",
+        "exercises": [
+          {
+            "name": "Ягодичный мост со штангой",
+            "defaultSets": 4,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Румынская тяга со штангой",
+            "defaultSets": 4,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Сгибания ног сидя",
+            "defaultSets": 3,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Отведение ноги в кроссовере",
+            "defaultSets": 3,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Подъём на носки стоя",
+            "defaultSets": 3,
+            "muscle": "Икры"
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Верх A (Спина + плечи)",
+        "muscles": "Спина, дельты, трицепс",
+        "exercises": [
+          {
+            "name": "Вертикальная тяга к груди",
+            "defaultSets": 4,
+            "muscle": "Спина"
+          },
+          {
+            "name": "Горизонтальная тяга блока",
+            "defaultSets": 3,
+            "muscle": "Спина"
+          },
+          {
+            "name": "Жим гантелей сидя",
+            "defaultSets": 3,
+            "muscle": "Плечи"
+          },
+          {
+            "name": "Махи гантелями в стороны",
+            "defaultSets": 4,
+            "muscle": "Плечи"
+          },
+          {
+            "name": "Разгибание трицепса на блоке",
+            "defaultSets": 3,
+            "muscle": "Трицепс"
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Низ B (Квадрицепс + ягодицы)",
+        "muscles": "Бёдра, ягодицы, икры",
+        "exercises": [
+          {
+            "name": "Приседания в Смите",
+            "defaultSets": 4,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Болгарские выпады",
+            "defaultSets": 3,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Жим ногами (высокая постановка)",
+            "defaultSets": 3,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Разведение ног в тренажёре",
+            "defaultSets": 4,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Подъём на носки сидя",
+            "defaultSets": 3,
+            "muscle": "Икры"
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Верх B (Тонус и руки)",
+        "muscles": "Грудь, спина, задняя дельта, руки",
+        "exercises": [
+          {
+            "name": "Жим гантелей на наклонной",
+            "defaultSets": 3,
+            "muscle": "Грудь"
+          },
+          {
+            "name": "Тяга гантели в наклоне",
+            "defaultSets": 3,
+            "muscle": "Спина"
+          },
+          {
+            "name": "Пуловер в кроссовере",
+            "defaultSets": 3,
+            "muscle": "Спина"
+          },
+          {
+            "name": "Задняя дельта в тренажёре",
+            "defaultSets": 4,
+            "muscle": "Плечи"
+          },
+          {
+            "name": "Сгибания на бицепс с гантелями",
+            "defaultSets": 3,
+            "muscle": "Бицепс"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "women_glutes_focus_4",
+    "category": "women",
+    "name": "Специализация на ягодицы",
+    "badge": "4 дня • 3 низа + 1 верх",
+    "description": "Максимальный акцент на ягодичные с разной нагрузкой (тяжёлый, объёмный и памп-дни) плюс одна поддерживающая тренировка верха.",
+    "days": [
+      {
+        "day": 1,
+        "title": "Ягодицы A (Тяжёлый)",
+        "muscles": "Ягодицы, задняя поверхность бедра",
+        "exercises": [
+          {
+            "name": "Ягодичный мост со штангой",
+            "defaultSets": 4,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Румынская тяга с гантелями",
+            "defaultSets": 4,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Болгарские выпады",
+            "defaultSets": 3,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Разведение ног в тренажёре",
+            "defaultSets": 3,
+            "muscle": "Ноги"
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Верх тела",
+        "muscles": "Спина, плечи, грудь, руки",
+        "exercises": [
+          {
+            "name": "Вертикальная тяга к груди",
+            "defaultSets": 4,
+            "muscle": "Спина"
+          },
+          {
+            "name": "Горизонтальная тяга к поясу",
+            "defaultSets": 3,
+            "muscle": "Спина"
+          },
+          {
+            "name": "Жим гантелей лёжа",
+            "defaultSets": 3,
+            "muscle": "Грудь"
+          },
+          {
+            "name": "Махи гантелями в стороны",
+            "defaultSets": 4,
+            "muscle": "Плечи"
+          },
+          {
+            "name": "Задняя дельта в тренажёре",
+            "defaultSets": 3,
+            "muscle": "Плечи"
+          },
+          {
+            "name": "Разгибание трицепса на блоке",
+            "defaultSets": 3,
+            "muscle": "Трицепс"
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Ягодицы B (Объём)",
+        "muscles": "Ягодицы, квадрицепсы",
+        "exercises": [
+          {
+            "name": "Жим ногами (высокая постановка)",
+            "defaultSets": 4,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Выпады назад с гантелями",
+            "defaultSets": 3,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Ягодичный мост в тренажёре",
+            "defaultSets": 4,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Отведение ноги в кроссовере",
+            "defaultSets": 3,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Сгибания ног лёжа",
+            "defaultSets": 3,
+            "muscle": "Ноги"
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Ягодицы C (Изоляция и памп)",
+        "muscles": "Ягодицы, бёдра, икры",
+        "exercises": [
+          {
+            "name": "Приседания гоблет с гантелью",
+            "defaultSets": 3,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Гиперэкстензия на ягодицы",
+            "defaultSets": 4,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Отведение ноги в кроссовере",
+            "defaultSets": 4,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Разведение ног в тренажёре",
+            "defaultSets": 4,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Подъём на носки стоя",
+            "defaultSets": 3,
+            "muscle": "Икры"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "women_beginner_2",
+    "category": "women",
+    "name": "Старт в зале (2 дня)",
+    "badge": "2 дня • Новичкам",
+    "description": "Комфортный вход в силовые тренировки на тренажёрах и с гантелями. Проработка всего тела за 2 занятия в неделю.",
+    "days": [
+      {
+        "day": 1,
+        "title": "День A (База)",
+        "muscles": "Ноги, ягодицы, спина, грудь",
+        "exercises": [
+          {
+            "name": "Жим ногами",
+            "defaultSets": 3,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Ягодичный мост в тренажёре",
+            "defaultSets": 3,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Вертикальная тяга к груди",
+            "defaultSets": 3,
+            "muscle": "Спина"
+          },
+          {
+            "name": "Бабочка в тренажёре",
+            "defaultSets": 3,
+            "muscle": "Грудь"
+          },
+          {
+            "name": "Махи гантелями в стороны",
+            "defaultSets": 3,
+            "muscle": "Плечи"
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "День B (Тонус)",
+        "muscles": "Ягодицы, бёдра, спина, руки",
+        "exercises": [
+          {
+            "name": "Приседания гоблет с гантелью",
+            "defaultSets": 3,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Сгибания ног сидя",
+            "defaultSets": 3,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Разведение ног в тренажёре",
+            "defaultSets": 3,
+            "muscle": "Ноги"
+          },
+          {
+            "name": "Горизонтальная тяга блока",
+            "defaultSets": 3,
+            "muscle": "Спина"
+          },
+          {
+            "name": "Разгибание трицепса на блоке",
+            "defaultSets": 3,
+            "muscle": "Трицепс"
+          },
+          {
+            "name": "Сгибания на бицепс с гантелями",
+            "defaultSets": 2,
+            "muscle": "Бицепс"
+          }
+        ]
+      }
+    ]
+  }
+]
